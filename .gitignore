@@ -48,6 +48,14 @@ out/
 tmp/
 *.log
 
+# API uploads (user-generated content)
+api/uploads/
+
+# Next.js extras
+web/.next/
+web/out/
+web/next-env.d.ts
+
 # Coverage
 coverage/
 htmlcov/
